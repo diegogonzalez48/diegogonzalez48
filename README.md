@@ -7,12 +7,26 @@
 💻 **Família professional:** Informàtica i Comunicacions (Cos PS · Especialitat 507)  
 🎓 **Docència:**
 - **Curs d'Especialització (Màster d'FP):** Ciberseguretat en Entorns de les Tecnologies de la Informació (CETI)
-- **Cicles Formatius (CFGM / CFGS):** Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat)
+- **CFGS Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat):**
+  - `0370` · Planificació i administració de xarxes
+  - `0374` · Administració de sistemes operatius
+  - `0375` · Serveis de xarxa i Internet
+  - `C037` · Seguretat en sistemes, xarxes i serveis *(bastionat defensiu)*
+  - `C038` · Ciberseguretat i hacking ètic *(auditoria ofensiva i forense)*
+  - `0379` · Projecte intermodular d'administració de sistemes informàtics en xarxa
 
 ---
 
-### 🛠️ Eines i entorns de treball a l'aula
-- **Sistemes Operatius i Virtualització:** Proxmox VE 9, Windows Server 2025, AlmaLinux 10.3, Ubuntu 26.04, Windows 11 Pro Edu, VirtualBox i Docker CE.
-- **Ciberseguretat, Forense i Auditoria:** Kali Linux, Parrot OS, OPNsense / pfSense / IPFire, Suricata, OpenVAS, Wireshark i suite de *pentesting* (Nmap, Burp Suite, Metasploit).
-- **Xarxes, WiFi i Monitoratge:** Cisco / ASA, MikroTik, D-Link, Ubiquiti (UniFi OS i AP), WireGuard, Zabbix 8.0 LTS, Grafana, GoAccess, Syslog / SNMP.
-- **Automatització i Desenvolupament:** GNU Bash, PowerShell 7, Python i Visual Studio Code.
+### 🏗️ Metodologia i Arquitectura del Laboratori (ABP Sincronitzat)
+Treballem mitjançant un **repte intermodular únic** on l'alumnat desplega, administra, bastiona i audita la infraestructura real d'una organització simulada al taller:
+
+- **Maquinari i Virtualització:** Servidors multisòcol SuperMicro (BMC/IPMI), Proxmox VE 9, VirtualBox i Docker CE.
+- **Sistemes Operatius i Directori:** Windows Server 2025 (AD DS, DNS, GPO, WAC), AlmaLinux 10.3, Ubuntu 26.04 (Server/Desktop), Windows 11 Pro Education, Samba, NFSv4, Cockpit i CUPS.
+- **Xarxes, WiFi i Seguretat Perimetral:** Commutadors Cisco Catalyst (2960/3850) i D-Link (DGS-1100/1510), encaminadors Cisco i MikroTik, punts d'accés Cisco Aironet i Ubiquiti (UniFi OS), tallafocs Cisco ASA 5508-X, OPNsense, pfSense, IPFire i túnels WireGuard.
+- **Ciberseguretat, Auditoria i Monitoratge:** Kali Linux, Parrot OS, Suricata, OpenVAS, Wireshark, suite de *pentesting* (Nmap, Burp Suite, Metasploit), Zabbix 7.0/8.0 LTS, Grafana, GoAccess, SNMPv3 i Syslog.
+- **Automatització i Desenvolupament:** GNU Bash, PowerShell 7, Python, Visual Studio Code i Git.
+
+---
+
+### 📚 Recursos i Apunts Oberts
+- 🌐 **Web de materials i autoavaluacions (MP07):** [diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes](https://diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes/)

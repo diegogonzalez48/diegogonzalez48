@@ -6,14 +6,13 @@
 🏫 **Centre:** Institut Nicolau Copèrnic (Terrassa)  
 💻 **Família professional:** Informàtica i Comunicacions (Cos PS · Especialitat 507)  
 🎓 **Docència:**
-- **Curs d'Especialització (Màster d'FP):** Ciberseguretat en Entorns de les Tecnologies de la Informació (CETI)
 - **CFGS Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat):**
-  - `0370` · Planificació i administració de xarxes
-  - `0374` · Administració de sistemes operatius
-  - `0375` · Serveis de xarxa i Internet
-  - `C037` · Seguretat en sistemes, xarxes i serveis *(bastionat defensiu)*
-  - `C038` · Ciberseguretat i hacking ètic *(auditoria ofensiva i forense)*
-  - `0379` · Projecte intermodular d'administració de sistemes informàtics en xarxa
+  - **Docència directa (2026–2027):**
+    - `0370` · Planificació i administració de xarxes (MP07)
+    - `0375` · Serveis de xarxa i Internet
+    - `0379` · Projecte intermodular d'administració de sistemes informàtics en xarxa
+  - **Coordinació ABP intermodular:** `0374` (Administració de sistemes operatius), `C037` (Seguretat en sistemes, xarxes i serveis) i `C038` (Ciberseguretat i hacking ètic)
+- **Curs d'Especialització (Màster d'FP):** Ciberseguretat en Entorns de les Tecnologies de la Informació (CETI)
 
 ---
 

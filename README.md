@@ -14,5 +14,5 @@
 ### 🛠️ Eines i entorns de treball a l'aula
 - **Sistemes Operatius i Virtualització:** Proxmox VE 9, Windows Server 2025, AlmaLinux 10.3, Ubuntu 26.04, Windows 11 Pro Edu, VirtualBox i Docker CE.
 - **Ciberseguretat, Forense i Auditoria:** Kali Linux, Parrot OS, OPNsense / pfSense / IPFire, Suricata, OpenVAS, Wireshark i suite de *pentesting* (Nmap, Burp Suite, Metasploit).
-- **Xarxes i Monitoratge:** Cisco / ASA, MikroTik, D-Link, WireGuard, Zabbix 8.0 LTS, Grafana, GoAccess, Syslog / SNMP.
+- **Xarxes, WiFi i Monitoratge:** Cisco / ASA, MikroTik, D-Link, Ubiquiti (UniFi OS i AP), WireGuard, Zabbix 8.0 LTS, Grafana, GoAccess, Syslog / SNMP.
 - **Automatització i Desenvolupament:** GNU Bash, PowerShell 7, Python i Visual Studio Code.

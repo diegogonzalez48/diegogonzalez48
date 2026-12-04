@@ -1,32 +1,46 @@
-### Hola! 👋 Sóc en Diego González (`diegogonzalez48`)
+# 👋 Hola, soc en Diego González (`diegogonzalez48`)
 
-<img src="https://avatars.githubusercontent.com/u/132007576?s=400&u=c799868d0c0b2a959851edda2bda2705efd993b8&v=4" alt="Diego González" width="140" align="right">
-
-**Professor funcionari de carrera de Formació Professional**  
-🏫 **Centre:** Institut Nicolau Copèrnic (Terrassa)  
-💻 **Família professional:** Informàtica i Comunicacions (Cos PS · Especialitat 507)  
-🎓 **Docència:**
-- **CFGS Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat):**
-  - **Docència directa (2026–2027):**
-    - `0370` · Planificació i administració de xarxes (MP07)
-    - `0375` · Serveis de xarxa i Internet (MP08)
-    - `0379` · Projecte intermodular d'administració de sistemes informàtics en xarxa
-  - **Coordinació ABP intermodular:** `0374` (Administració de sistemes operatius), `C037` (Seguretat en sistemes, xarxes i serveis) i `C038` (Ciberseguretat i hacking ètic)
-- **Curs d'Especialització (Màster d'FP):** Ciberseguretat en Entorns de les Tecnologies de la Informació (CETI)
+**Professor d'Informàtica i Comunicacions (Cos PS · Especialitat 507)**  
+📍 **Institut Nicolau Copèrnic** (Terrassa) · Departament d'Informàtica i Comunicacions
 
 ---
 
-### 🏗️ Metodologia i Arquitectura del Laboratori (ABP Sincronitzat)
-Treballem mitjançant un **repte intermodular únic** on l'alumnat desplega, administra, bastiona i audita la infraestructura real d'una organització simulada al taller:
+### 👨‍🏫 Docència i Coordinació · Curs 2026–2027
 
-- **Maquinari i Virtualització:** Servidors multisòcol SuperMicro (BMC/IPMI), Proxmox VE 9, VirtualBox i Docker CE.
-- **Sistemes Operatius i Directori:** Windows Server 2025 (AD DS, DNS, GPO, WAC), AlmaLinux 10.3, Ubuntu 26.04 (Server/Desktop), Windows 11 Pro Education, Samba, NFSv4, Cockpit i CUPS.
-- **Xarxes, WiFi i Seguretat Perimetral:** Commutadors Cisco Catalyst (2960/3850) i D-Link (DGS-1100/1510), encaminadors Cisco i MikroTik, punts d'accés Cisco Aironet i Ubiquiti (UniFi OS), tallafocs Cisco ASA 5508-X, OPNsense, pfSense, IPFire i túnels WireGuard.
-- **Ciberseguretat, Auditoria i Monitoratge:** Kali Linux, Parrot OS, Suricata, OpenVAS, Wireshark, suite de *pentesting* (Nmap, Burp Suite, Metasploit), Zabbix 7.0/8.0 LTS, Grafana, GoAccess, SNMPv3 i Syslog.
-- **Automatització i Desenvolupament:** GNU Bash, PowerShell 7, Python, Visual Studio Code i Git.
+Docència directa a **2n curs de CFGS Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat)** i coordinació d'Aprenentatge Basat en Projectes (ABP) intermodular:
+
+- 🌐 **`0370` / MP07 · Planificació i administració de xarxes:** Disseny lògic i físic, VLANs, encaminament, WiFi corporativa i seguretat perimetral.
+- 🖥️ **`0375` / MP08 · Serveis de xarxa i Internet:** Serveis centrals d'infraestructura, resolució de noms, serveis web, missatgeria i transferència.
+- 🚀 **`0379` / MP14 · Projecte intermodular d'ASIX:** Enginyeria de projectes TIC, viabilitat tècnica/econòmica, planificació, PRL, qualitat (KPI/SLA) i defensa tècnica.
+- 🔗 **Coordinació ABP Intermodular:** Integració sincronitzada de laboratoris amb **`0374` (MP06 · Administració de sistemes operatius)**, **`C037` (Seguretat en sistemes, xarxes i serveis)**, **`C038` (Ciberseguretat i hacking ètic)** i sinergies amb el **Màster d'FP en Ciberseguretat (CETI)**.
 
 ---
 
-### 📚 Recursos i Apunts Oberts
-- 🌐 **MP07 · Planificació i administració de xarxes:** [diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes](https://diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes/)
-- 🌐 **MP08 · Serveis de xarxa i Internet:** [diegogonzalez48.github.io/MP08-Serveis-xarxa-internet](https://diegogonzalez48.github.io/MP08-Serveis-xarxa-internet/)
+### 📚 Portals Web d'Apunts, Pràctiques i Projectes (MkDocs)
+
+Accés obert als materials docents, guies de laboratori, plantilles i rúbriques d'avaluació:
+
+- 🌐 **MP07 (0370) · Planificació i administració de xarxes:**  
+  👉 [diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes](https://diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes/)
+- 🌐 **MP08 (0375) · Serveis de xarxa i Internet:**  
+  👉 [diegogonzalez48.github.io/MP08-Serveis-xarxa-internet](https://diegogonzalez48.github.io/MP08-Serveis-xarxa-internet/)
+- 🚀 **MP14 (0379) · Projecte intermodular d'ASIX (Guies, Plantilles i Rúbriques):**  
+  👉 [diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular](https://diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular/)
+
+---
+
+### 🛠️ Ecosistema Tecnològic i Infraestructura de Laboratori
+
+Entorn real de desplegament, administració, monitoratge i auditoria de seguretat utilitzat a les pràctiques i projectes:
+
+- **Virtualització i Maquinari:** Servidors SuperMicro (IPMI), Proxmox VE 9, Docker CE.
+- **Sistemes Operatius:** Windows Server 2025, Windows 11 Pro Education, AlmaLinux 10.3, Ubuntu 26.04 LTS.
+- **Xarxes i Seguretat Perimetral:** Cisco IOS, MikroTik RouterOS, D-Link, Ubiquiti (UniFi OS / AP), OPNsense, pfSense, IPFire, WireGuard / OpenVPN.
+- **Monitoratge, Auditoria i Automatització:** Zabbix 8.0 LTS, Grafana, GoAccess, OpenVAS, Kali Linux / Parrot OS, Bash, PowerShell, Git.
+
+---
+
+### 📫 Contacte i Xarxa Acadèmica
+
+- **Centre:** Institut Nicolau Copèrnic · Terrassa (Barcelona)
+- **Repositoris:** [github.com/diegogonzalez48](https://github.com/diegogonzalez48)

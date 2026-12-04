@@ -1,36 +1,15 @@
-### Hi there 👋
+### Hola! 👋 Sóc en Diego González (`diegogonzalez48`)
 
+<img src="https://avatars.githubusercontent.com/u/132007576?s=400&u=c799868d0c0b2a959851edda2bda2705efd993b8&v=4" alt="Diego González" width="140" align="right">
 
-# diegogonzalez48
+**Professor funcionari de carrera de Formació Professional**  
+🏫 **Centre:** Institut Nicolau Copèrnic (Terrassa)  
+💻 **Família professional:** Informàtica i Comunicacions (Cos PS · Especialitat 507)  
+🎓 **Docència:** Cicles Formatius de Grau Mitjà i Grau Superior (ASIX · Perfil Ciberseguretat)
 
-<img src="https://avatars.githubusercontent.com/u/132007576?s=400&u=c799868d0c0b2a959851edda2bda2705efd993b8&v=4" alt="diego"> 
+---
 
-<!--
-**diegogonzalez48/diegogonzalez48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ... Institut Nicolau Copèrnic
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ... 
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-Professor funcionari de carrera de Formació Professional a l'Institut Nicolau Copèrnic
-Família professional: Informàtica i comunicacions
-PS 507
-
-School-based setting, Vocational/Technical education (VET), Post-compulsory, Public, Theoretical and practical, Teacher, Civil servant
-
-
-
-Altres:
-
-
-<a href="https://www.sourcetreeapp.com/"> Programa desktop per Windows sourcetree </a>
-
-<a href="https://www.gitkraken.com/"> Programa desktop per Linux Visual + gitkraken </a>
+### 🛠️ Eines i entorns de treball a l'aula
+* **Sistemes Operatius i Virtualització:** Proxmox VE 9, Windows Server 2025, AlmaLinux 10.3, Ubuntu 26.04, Windows 11 Pro Edu, VirtualBox i Docker CE.
+* **Xarxes, Seguretat i Monitoratge:** Cisco / ASA, Zabbix 8.0 LTS, Grafana, GoAccess, Syslog / SNMP.
+* **Automatització i Desenvolupament:** GNU Bash, PowerShell 7, Python i Visual Studio Code[cite: 1, 2, 3].

@@ -13,6 +13,6 @@
 
 ### 🛠️ Eines i entorns de treball a l'aula
 * **Sistemes Operatius i Virtualització:** Proxmox VE 9, Windows Server 2025, AlmaLinux 10.3, Ubuntu 26.04, Windows 11 Pro Edu, VirtualBox i Docker CE.
-* **Ciberseguretat, Forense i Auditoria:** OPNsense, Suricata/Zeek, Volatility 3, Autopsy, MISP, OpenVAS, Wireshark i suite de *pentesting* (Nmap, Burp Suite, Impacket, BloodHound).
+* **Ciberseguretat, Forense i Auditoria:** OPNsense, Suricata, OpenVAS, Wireshark i suite de *pentesting* (Nmap, Burp Suite).
 * **Xarxes i Monitoratge:** Cisco / ASA, Zabbix 8.0 LTS, Grafana, GoAccess, Syslog / SNMP.
 * **Automatització i Desenvolupament:** GNU Bash, PowerShell 7, Python i Visual Studio Code[cite: 1, 2, 3].

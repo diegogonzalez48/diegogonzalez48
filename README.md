@@ -48,4 +48,4 @@ Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en
 
 ---
 
-<sub>📄 Materials docents publicats amb llicència [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca), excepte que s'indiqui el contrari.</sub>
+<sub>📄 Materials docents publicats amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca) (reconeixement, no comercial, compartir igual), excepte que s'indiqui el contrari.</sub>

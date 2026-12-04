@@ -9,7 +9,7 @@
 - **CFGS Administració de Sistemes Informàtics en Xarxa (ASIX · Perfil Ciberseguretat):**
   - **Docència directa (2026–2027):**
     - `0370` · Planificació i administració de xarxes (MP07)
-    - `0375` · Serveis de xarxa i Internet
+    - `0375` · Serveis de xarxa i Internet (MP08)
     - `0379` · Projecte intermodular d'administració de sistemes informàtics en xarxa
   - **Coordinació ABP intermodular:** `0374` (Administració de sistemes operatius), `C037` (Seguretat en sistemes, xarxes i serveis) i `C038` (Ciberseguretat i hacking ètic)
 - **Curs d'Especialització (Màster d'FP):** Ciberseguretat en Entorns de les Tecnologies de la Informació (CETI)
@@ -28,4 +28,5 @@ Treballem mitjançant un **repte intermodular únic** on l'alumnat desplega, adm
 ---
 
 ### 📚 Recursos i Apunts Oberts
-- 🌐 **Web de materials i autoavaluacions (MP07):** [diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes](https://diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes/)
+- 🌐 **MP07 · Planificació i administració de xarxes:** [diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes](https://diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes/)
+- 🌐 **MP08 · Serveis de xarxa i Internet:** [diegogonzalez48.github.io/MP08-Serveis-xarxa-internet](https://diegogonzalez48.github.io/MP08-Serveis-xarxa-internet/)

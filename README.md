@@ -15,15 +15,40 @@
 
 ### 📚 Portals web docents
 
-Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en accés obert per a l'alumnat de **2n d'ASIX (perfil Ciberseguretat)**:
+Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en accés obert per a l'alumnat de **2n d'ASIX (perfil Ciberseguretat)**, i un curs transversal obert a tothom:
 
 | Mòdul | Descripció | Portal web | Estat |
 | :--- | :--- | :--- | :---: |
 | **MP07 (`0370`)** | Planificació i administració de xarxes | [diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes](https://diegogonzalez48.github.io/MP07-Planificacio-administracio-xarxes/) | [![Publicació](https://github.com/diegogonzalez48/MP07-Planificacio-administracio-xarxes/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/MP07-Planificacio-administracio-xarxes/actions/workflows/pages.yml) |
 | **MP08 (`0375`)** | Serveis de xarxa i internet | [diegogonzalez48.github.io/MP08-Serveis-xarxa-internet](https://diegogonzalez48.github.io/MP08-Serveis-xarxa-internet/) | [![Publicació](https://github.com/diegogonzalez48/MP08-Serveis-xarxa-internet/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/MP08-Serveis-xarxa-internet/actions/workflows/pages.yml) |
 | **MP14 (`0379`)** | Projecte intermodular d'ASIX *(guies, plantilles i rúbriques)* | [diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular](https://diegogonzalez48.github.io/ASIX2AT-MP14-Projecte-Intermodular/) | [![Publicació](https://github.com/diegogonzalez48/ASIX2AT-MP14-Projecte-Intermodular/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/ASIX2AT-MP14-Projecte-Intermodular/actions/workflows/pages.yml) |
+| **Al dia** *(transversal)* | Curs d'actualitzacions de seguretat: Windows, Linux, macOS, iOS, Android, Samsung, firmware i capes ocultes, amb cicle de vida dels sistemes *(castellà i català, 3 nivells)* | [diegogonzalez48.github.io/Al-Dia](https://diegogonzalez48.github.io/Al-Dia/) | [![Publicació](https://github.com/diegogonzalez48/Al-Dia/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/Al-Dia/actions/workflows/pages.yml) |
 
 🔒 **Webs estàtiques mantingudes amb criteris de seguretat:** es generen amb [Zensical](https://zensical.org/) i es publiquen a GitHub Pages amb GitHub Actions. Les dependències tenen la versió i el hash fixats, les actions estan fixades per SHA i els permisos són mínims. Cada mes es fa una auditoria automàtica de vulnerabilitats (`pip-audit`) i d'enllaços, i Dependabot proposa les actualitzacions. Les webs no tenen rastrejadors ni carreguen fonts o scripts de tercers.
+
+### 🧪 Material en preparació · pendent de revisió
+
+> [!WARNING]
+> Aquests portals ja són públics, però el contingut **encara s'està revisant**: pot tenir errors i pot canviar sense avís. No són materials oficials del curs fins que passin a la taula anterior.
+
+**Mòduls**
+
+| Mòdul | Descripció | Portal web | Repositori |
+| :--- | :--- | :--- | :--- |
+| **MP05 (`0371`)** · 1r | Fonaments de maquinari | [Web](https://diegogonzalez48.github.io/0371-Fonaments-maquinari/) | [0371-Fonaments-maquinari](https://github.com/diegogonzalez48/0371-Fonaments-maquinari) |
+| **MP06 (`0374`)** | Administració de sistemes operatius | [Web](https://diegogonzalez48.github.io/0374-Administracio-sistemes-operatius/) | [0374-Administracio-sistemes-operatius](https://github.com/diegogonzalez48/0374-Administracio-sistemes-operatius) |
+| **MP11 (`0378`)** · 1r | Seguretat i alta disponibilitat | [Web](https://diegogonzalez48.github.io/0378-Seguretat-alta-disponibilitat/) | [0378-Seguretat-alta-disponibilitat](https://github.com/diegogonzalez48/0378-Seguretat-alta-disponibilitat) |
+| **MP21 (`C037`)** | Seguretat en sistemes, xarxes i serveis | [Web](https://diegogonzalez48.github.io/C037-Seguretat-sistemes-xarxes-serveis/) | [C037-Seguretat-sistemes-xarxes-serveis](https://github.com/diegogonzalez48/C037-Seguretat-sistemes-xarxes-serveis) |
+| **MP22 (`C038`)** | Ciberseguretat i hacking ètic | [Web](https://diegogonzalez48.github.io/C038-Ciberseguretat-hacking-etic/) | [C038-Ciberseguretat-hacking-etic](https://github.com/diegogonzalez48/C038-Ciberseguretat-hacking-etic) |
+
+**Guies transversals de laboratori**
+
+| Guia | Descripció | Portal web | Repositori |
+| :--- | :--- | :--- | :--- |
+| **Docker CE segur** | Docker CE pas a pas amb seguretat des del primer dia (Ubuntu 26.04 i AlmaLinux 10) | [Web](https://diegogonzalez48.github.io/Docker-CE-Segur/) | [Docker-CE-Segur](https://github.com/diegogonzalez48/Docker-CE-Segur) |
+| **Vagrant segur** | Vagrant amb VirtualBox des de la ciberseguretat (Ubuntu, AlmaLinux i Windows) | [Web](https://diegogonzalez48.github.io/Vagrant-Segur/) | [Vagrant-Segur](https://github.com/diegogonzalez48/Vagrant-Segur) |
+| **Incus segur** | Contenidors de sistema i VM amb Incus, continuació de Vagrant segur | [Web](https://diegogonzalez48.github.io/Incus-Segur/) | [Incus-Segur](https://github.com/diegogonzalez48/Incus-Segur) |
+| **OpenTofu segur** | Infraestructura com a codi amb OpenTofu sobre AWS Academy, Proxmox VE i VirtualBox | [Web](https://diegogonzalez48.github.io/OpenTofu-IaC-segura/) | [OpenTofu-IaC-segura](https://github.com/diegogonzalez48/OpenTofu-IaC-segura) |
 
 ---
 
@@ -50,4 +75,4 @@ Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en
 
 ---
 
-<sub>📄 Materials docents publicats amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca) (reconeixement, no comercial, compartir igual), excepte el Projecte intermodular (MP14), amb llicència [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca), i allò que s'indiqui expressament.</sub>
+<sub>📄 Materials docents publicats amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca) (reconeixement, no comercial, compartir igual), excepte el Projecte intermodular (MP14) i el curs Al dia, amb llicència [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca), i allò que s'indiqui expressament.</sub>

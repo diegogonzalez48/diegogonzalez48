@@ -33,22 +33,22 @@ Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en
 
 **Mòduls**
 
-| Mòdul | Descripció | Portal web | Repositori |
-| :--- | :--- | :--- | :--- |
-| **MP05 (`0371`)** · 1r | Fonaments de maquinari | [Web](https://diegogonzalez48.github.io/0371-Fonaments-maquinari/) | [0371-Fonaments-maquinari](https://github.com/diegogonzalez48/0371-Fonaments-maquinari) |
-| **MP06 (`0374`)** | Administració de sistemes operatius | [Web](https://diegogonzalez48.github.io/0374-Administracio-sistemes-operatius/) | [0374-Administracio-sistemes-operatius](https://github.com/diegogonzalez48/0374-Administracio-sistemes-operatius) |
-| **MP11 (`0378`)** · 1r | Seguretat i alta disponibilitat | [Web](https://diegogonzalez48.github.io/0378-Seguretat-alta-disponibilitat/) | [0378-Seguretat-alta-disponibilitat](https://github.com/diegogonzalez48/0378-Seguretat-alta-disponibilitat) |
-| **MP21 (`C037`)** | Seguretat en sistemes, xarxes i serveis | [Web](https://diegogonzalez48.github.io/C037-Seguretat-sistemes-xarxes-serveis/) | [C037-Seguretat-sistemes-xarxes-serveis](https://github.com/diegogonzalez48/C037-Seguretat-sistemes-xarxes-serveis) |
-| **MP22 (`C038`)** | Ciberseguretat i hacking ètic | [Web](https://diegogonzalez48.github.io/C038-Ciberseguretat-hacking-etic/) | [C038-Ciberseguretat-hacking-etic](https://github.com/diegogonzalez48/C038-Ciberseguretat-hacking-etic) |
+| Mòdul | Descripció | Portal web | Estat |
+| :--- | :--- | :--- | :---: |
+| **MP05 (`0371`)** · 1r | Fonaments de maquinari | [diegogonzalez48.github.io/0371-Fonaments-maquinari](https://diegogonzalez48.github.io/0371-Fonaments-maquinari/) | [![Publicació](https://github.com/diegogonzalez48/0371-Fonaments-maquinari/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/0371-Fonaments-maquinari/actions/workflows/pages.yml) |
+| **MP06 (`0374`)** | Administració de sistemes operatius | [diegogonzalez48.github.io/0374-Administracio-sistemes-operatius](https://diegogonzalez48.github.io/0374-Administracio-sistemes-operatius/) | [![Publicació](https://github.com/diegogonzalez48/0374-Administracio-sistemes-operatius/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/0374-Administracio-sistemes-operatius/actions/workflows/pages.yml) |
+| **MP11 (`0378`)** · 1r | Seguretat i alta disponibilitat | [diegogonzalez48.github.io/0378-Seguretat-alta-disponibilitat](https://diegogonzalez48.github.io/0378-Seguretat-alta-disponibilitat/) | [![Publicació](https://github.com/diegogonzalez48/0378-Seguretat-alta-disponibilitat/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/0378-Seguretat-alta-disponibilitat/actions/workflows/pages.yml) |
+| **MP21 (`C037`)** | Seguretat en sistemes, xarxes i serveis | [diegogonzalez48.github.io/C037-Seguretat-sistemes-xarxes-serveis](https://diegogonzalez48.github.io/C037-Seguretat-sistemes-xarxes-serveis/) | [![Publicació](https://github.com/diegogonzalez48/C037-Seguretat-sistemes-xarxes-serveis/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/C037-Seguretat-sistemes-xarxes-serveis/actions/workflows/pages.yml) |
+| **MP22 (`C038`)** | Ciberseguretat i hacking ètic | [diegogonzalez48.github.io/C038-Ciberseguretat-hacking-etic](https://diegogonzalez48.github.io/C038-Ciberseguretat-hacking-etic/) | [![Publicació](https://github.com/diegogonzalez48/C038-Ciberseguretat-hacking-etic/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/C038-Ciberseguretat-hacking-etic/actions/workflows/pages.yml) |
 
 **Guies transversals de laboratori**
 
-| Guia | Descripció | Portal web | Repositori |
-| :--- | :--- | :--- | :--- |
-| **Docker CE segur** | Docker CE pas a pas amb seguretat des del primer dia (Ubuntu 26.04 i AlmaLinux 10) | [Web](https://diegogonzalez48.github.io/Docker-CE-Segur/) | [Docker-CE-Segur](https://github.com/diegogonzalez48/Docker-CE-Segur) |
-| **Vagrant segur** | Vagrant amb VirtualBox des de la ciberseguretat (Ubuntu, AlmaLinux i Windows) | [Web](https://diegogonzalez48.github.io/Vagrant-Segur/) | [Vagrant-Segur](https://github.com/diegogonzalez48/Vagrant-Segur) |
-| **Incus segur** | Contenidors de sistema i VM amb Incus, continuació de Vagrant segur | [Web](https://diegogonzalez48.github.io/Incus-Segur/) | [Incus-Segur](https://github.com/diegogonzalez48/Incus-Segur) |
-| **OpenTofu segur** | Infraestructura com a codi amb OpenTofu sobre AWS Academy, Proxmox VE i VirtualBox | [Web](https://diegogonzalez48.github.io/OpenTofu-IaC-segura/) | [OpenTofu-IaC-segura](https://github.com/diegogonzalez48/OpenTofu-IaC-segura) |
+| Guia | Descripció | Portal web | Estat |
+| :--- | :--- | :--- | :---: |
+| **Docker CE segur** | Docker CE pas a pas amb seguretat des del primer dia (Ubuntu 26.04 i AlmaLinux 10) | [diegogonzalez48.github.io/Docker-CE-Segur](https://diegogonzalez48.github.io/Docker-CE-Segur/) | [![Publicació](https://github.com/diegogonzalez48/Docker-CE-Segur/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/Docker-CE-Segur/actions/workflows/pages.yml) |
+| **Vagrant segur** | Vagrant amb VirtualBox des de la ciberseguretat (Ubuntu, AlmaLinux i Windows) | [diegogonzalez48.github.io/Vagrant-Segur](https://diegogonzalez48.github.io/Vagrant-Segur/) | [![Publicació](https://github.com/diegogonzalez48/Vagrant-Segur/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/Vagrant-Segur/actions/workflows/pages.yml) |
+| **Incus segur** | Contenidors de sistema i VM amb Incus, continuació de Vagrant segur | [diegogonzalez48.github.io/Incus-Segur](https://diegogonzalez48.github.io/Incus-Segur/) | [![Publicació](https://github.com/diegogonzalez48/Incus-Segur/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/Incus-Segur/actions/workflows/pages.yml) |
+| **OpenTofu segur** | Infraestructura com a codi amb OpenTofu sobre AWS Academy, Proxmox VE i VirtualBox | [diegogonzalez48.github.io/OpenTofu-IaC-segura](https://diegogonzalez48.github.io/OpenTofu-IaC-segura/) | [![Publicació](https://github.com/diegogonzalez48/OpenTofu-IaC-segura/actions/workflows/pages.yml/badge.svg)](https://github.com/diegogonzalez48/OpenTofu-IaC-segura/actions/workflows/pages.yml) |
 
 ---
 

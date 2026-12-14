@@ -9,6 +9,11 @@
 [![Centre](https://img.shields.io/badge/Centre-INS%20Nicolau%20Copèrnic-005A9C?style=for-the-badge)](https://www.copernic.cat/ca)
 [![Cicle](https://img.shields.io/badge/CFGS-ASIX%20·%20Ciberseguretat-8A2BE2?style=for-the-badge)](https://www.copernic.cat/ca/cfgs-administracio-de-sistemes-informatics-en-xarxa-ciberseguretat)
 
+[![Tria Educativa: CFGS d'Informàtica i comunicacions](https://img.shields.io/badge/Tria%20Educativa-CFGS%20Inform%C3%A0tica%20i%20comunicacions-8A2BE2?style=for-the-badge&labelColor=4B1C7A)](https://triaeducativa.gencat.cat/ca/fp/grau-superior/families-professionals/informatica-comunicacions/)
+[![Fitxa oficial del cicle ASIX Ciberseguretat (ICA1)](https://img.shields.io/badge/Fitxa%20oficial-ASIX%20%C2%B7%20Ciberseguretat%20%28ICA1%29-8A2BE2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=4B1C7A)](https://www.gencat.cat/ensenyament/eac/pdf/CFPS____ICA1_CA.pdf)  
+[![Tria Educativa: cursos d'especialització d'Informàtica i comunicacions](https://img.shields.io/badge/Tria%20Educativa-Cursos%20d%27especialitzaci%C3%B3%20IC-D35400?style=for-the-badge&labelColor=7A2F00)](https://triaeducativa.gencat.cat/ca/fp/cursos-especialitzacio/families-professionals/informatica-comunicacions/)
+[![Fitxa oficial del curs d'especialització en ciberseguretat (IC01)](https://img.shields.io/badge/Fitxa%20oficial-Ciberseguretat%20en%20entorns%20TI%20%28IC01%29-D35400?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=7A2F00)](https://www.gencat.cat/ensenyament/eac/pdf/EFPS____IC01_CA.pdf)
+
 </div>
 
 ---
@@ -59,7 +64,7 @@ Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en
 - 🌐 **`0370` · Planificació i administració de xarxes:** arquitectures LAN/WAN, VLAN 802.1Q, encaminament estàtic i dinàmic (OSPF) amb Cisco, MikroTik i OpenWrt, Wi-Fi WPA2/WPA3 Personal, NAT i perímetre, monitoratge amb SNMPv3/syslog.
 - 🖥️ **`0375` · Serveis de xarxa i internet:** DNS (BIND 9 / Windows), DHCP (ISC Kea) amb relay, web (Apache / Nginx / IIS), SFTP/FTPS, correu (Zentyal), missatgeria i VoIP (FreePBX).
 - 🚀 **`0379` · Projecte intermodular d'ASIX:** enginyeria de projectes TIC, viabilitat tècnica i econòmica, planificació, PRL, qualitat (KPI/SLA) i defensa tècnica.
-- 🔗 **Sinergia intermodular:** coordinació amb **MP06 `0374` (Administració de sistemes operatius)**, **MP21 `C037` (Seguretat en sistemes, xarxes i serveis)**, **MP22 `C038` (Ciberseguretat i hacking ètic)** i el **Màster d'FP en Ciberseguretat (CETI)**.
+- 🔗 **Sinergia intermodular:** coordinació amb **MP06 `0374` (Administració de sistemes operatius)**, **MP21 `C037` (Seguretat en sistemes, xarxes i serveis)**, **MP22 `C038` (Ciberseguretat i hacking ètic)** i el **Màster d'FP en Ciberseguretat (CETI)** ([curs d'especialització IC01](https://www.gencat.cat/ensenyament/eac/pdf/EFPS____IC01_CA.pdf), 720 h).
 
 ---
 

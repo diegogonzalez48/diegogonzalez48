@@ -10,9 +10,9 @@
 [![Cicle](https://img.shields.io/badge/CFGS-ASIX%20·%20Ciberseguretat-8A2BE2?style=for-the-badge)](https://www.copernic.cat/ca/cfgs-administracio-de-sistemes-informatics-en-xarxa-ciberseguretat)
 
 [![Tria Educativa: CFGS d'Informàtica i comunicacions](https://img.shields.io/badge/Tria%20Educativa-CFGS%20Inform%C3%A0tica%20i%20comunicacions-8A2BE2?style=for-the-badge&labelColor=4B1C7A)](https://triaeducativa.gencat.cat/ca/fp/grau-superior/families-professionals/informatica-comunicacions/)
-[![Fitxa oficial del cicle ASIX Ciberseguretat (ICA1)](https://img.shields.io/badge/Fitxa%20oficial-ASIX%20%C2%B7%20Ciberseguretat%20%28ICA1%29-8A2BE2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=4B1C7A)](https://www.gencat.cat/ensenyament/eac/pdf/CFPS____ICA1_CA.pdf)  
+[![Fitxa oficial del cicle ASIX Ciberseguretat (ICA1, PDF)](https://img.shields.io/badge/Fitxa%20oficial-ASIX%20%C2%B7%20Ciberseguretat%20%28ICA1%2C%20PDF%29-8A2BE2?style=for-the-badge&labelColor=4B1C7A)](https://www.gencat.cat/ensenyament/eac/pdf/CFPS____ICA1_CA.pdf)  
 [![Tria Educativa: cursos d'especialització d'Informàtica i comunicacions](https://img.shields.io/badge/Tria%20Educativa-Cursos%20d%27especialitzaci%C3%B3%20IC-D35400?style=for-the-badge&labelColor=7A2F00)](https://triaeducativa.gencat.cat/ca/fp/cursos-especialitzacio/families-professionals/informatica-comunicacions/)
-[![Fitxa oficial del curs d'especialització en ciberseguretat (IC01)](https://img.shields.io/badge/Fitxa%20oficial-Ciberseguretat%20en%20entorns%20TI%20%28IC01%29-D35400?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=7A2F00)](https://www.gencat.cat/ensenyament/eac/pdf/EFPS____IC01_CA.pdf)
+[![Fitxa oficial del curs d'especialització en ciberseguretat (IC01, PDF)](https://img.shields.io/badge/Fitxa%20oficial-Ciberseguretat%20en%20entorns%20TI%20%28IC01%2C%20PDF%29-D35400?style=for-the-badge&labelColor=7A2F00)](https://www.gencat.cat/ensenyament/eac/pdf/EFPS____IC01_CA.pdf)
 
 </div>
 

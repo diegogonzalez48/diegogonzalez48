@@ -89,11 +89,12 @@ Materials teòrics, guies de laboratori, plantilles i rúbriques d'avaluació en
 
 | Àmbit | Tecnologies, sistemes i equipament |
 | :--- | :--- |
-| **Virtualització i maquinari** | Servidors SuperMicro (BMC/IPMI), Proxmox VE 9.3, VirtualBox, IsardVDI, Docker CE |
+| **Virtualització i maquinari** | Servidors SuperMicro (BMC/IPMI), Proxmox VE 9.3, VirtualBox, Vagrant, IsardVDI, Docker CE, Incus, FOG Project |
 | **Sistemes operatius** | Windows Server 2025, Windows 11 Pro Education, AlmaLinux 10.3, Ubuntu 26.04 LTS |
-| **Xarxes i seguretat perimetral** | Cisco Catalyst / ISR / ASA, MikroTik RouterOS, OpenWrt, FRRouting, D-Link, Ubiquiti UniFi, IPFire, OPNsense, pfSense |
-| **Monitoratge i auditoria** | Zabbix LTS, Grafana, Splunk Free, GoAccess, OpenVAS (Greenbone), Kali Linux / Parrot OS |
-| **Automatització, publicació i gestió de projectes** | Bash, PowerShell, Git, GitHub Actions, Zensical, Redmine |
+| **Xarxes i seguretat perimetral** | Cisco Catalyst / ISR / ASA, MikroTik RouterOS, OpenWrt, FRRouting, D-Link, Ubiquiti UniFi, IPFire, OPNsense, pfSense, Suricata, FreeRADIUS |
+| **Identitat, dades i còpies** | Active Directory, Keycloak, PostgreSQL 18, MariaDB 11.8 LTS, restic |
+| **Monitoratge i auditoria** | Zabbix LTS, Grafana, Prometheus, Wazuh, Splunk Free, GoAccess, OpenVAS (Greenbone), Kali Linux / Parrot OS |
+| **Automatització, publicació i gestió de projectes** | Bash, PowerShell, Ansible, OpenTofu, Git, Forgejo, GitHub Actions, Zensical, Redmine |
 
 ---
 
